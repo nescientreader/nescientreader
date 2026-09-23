@@ -21,7 +21,7 @@
 ![Medieval](https://64.media.tumblr.com/16e2666ab51ca3199f3e3d0b5bcc862d/e22db29ca1a27d08-4c/s400x600/b656dc2845c6dc18f07f04c166246fee2ec8dff7.gifv) 
 ![Divider](https://64.media.tumblr.com/62b20abe8c686731b46291cff731e85b/84e68efc5a042ca7-8f/s1280x1920/af3994a07af1213eadc3b62f53ea3f0055c03ebe.gifv)
 
-  ♡   .     ʟɪᴀɴ      : ‎  ᛝ     ɪɴꜰᴘ ꜱᴏ4    ◞      they   . [<a href="https://nescientsreader.straw.page">click here</a>]
+  ♡   .     ʟɪᴀɴ      : ‎  ᛝ     ɪɴꜰᴊ ꜱᴏ4    ◞      they   . [<a href="https://nescientsreader.straw.page">click here</a>]
 
 ![Blinkie](https://cyberneticdryad.neocities.org/collections/blinkies/butterflies.gif)
 ![Blinkie](https://artwork.neocities.org/photos/blinkies/believe3a.gif)
